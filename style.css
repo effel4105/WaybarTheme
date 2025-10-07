@@ -23,7 +23,7 @@ window#waybar.hidden {
 #temperature,
 #idle_inhibitor,
 #pulseaudio,
-#pulseaudio_slider,
+#pulseaudio-slider,
 #network,
 #language {
   color: #161320;
@@ -141,14 +141,19 @@ window#waybar.hidden {
 }
 
 #pulseaudio {
+  min-width: 55px;
   color: #1A1826;
   background: #F5E0DC;
 }
 
-#pulseaudio_slider {
+#pulseaudio-slider {
   color: #1A1826;
   background: #E8A2AF;
+  min-width: 50px;
 }
+
+#pulseaudio-slider slider {}
+
 
 #network {
   background: #CBA6F7;
