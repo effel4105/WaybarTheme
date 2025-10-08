@@ -16,7 +16,7 @@ Full screen:
 
 ---
 
-## 🚀 Installation
+## 📦 Installation
 
 1. Clone this repository:
    ```bash
@@ -32,7 +32,7 @@ Full screen:
 
 🧭 Waybar
 
-🔤 NerdFonts Font(recommended for better icon and glyph rendering)
+🖋️ NerdFonts Font(recommended for better icon and glyph rendering)
 
 🖥️ Hyprland (or any compositor compatible with Waybar)
     
@@ -47,7 +47,7 @@ Feel free to use, modify, and share.
 
 ---
 
-## 🙌 Credits
+## 🤝 Credits
 
 Inspired by other themes and community customizations:
 
