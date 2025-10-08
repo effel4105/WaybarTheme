@@ -28,7 +28,7 @@ Full screen:
 
 ---
 
-⚙️ Requirements
+## ⚙️ Requirements
 
 🧭 Waybar
 
@@ -39,7 +39,7 @@ Full screen:
     
 ---
 
-📄 License
+## 📄 License
 
 📝 MIT License
 
@@ -47,7 +47,7 @@ Feel free to use, modify, and share.
 
 ---
 
-🙌 Credits
+## 🙌 Credits
 
 Inspired by other themes and community customizations:
 
