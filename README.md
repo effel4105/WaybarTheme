@@ -59,4 +59,6 @@ Inspired by other themes and community customizations:
 
 🔗 Wallpaper: [xtrafondos.com](https://www.xtrafondos.com/wallpaper/3840x2517/12224-paisaje-anime-arte-digital.html)
 
+🔗 Wallpaper2: [alphacoders.com](https://wall.alphacoders.com/big.php?i=896653)
+
 🤖 And quite a few AI-assisted queries.
