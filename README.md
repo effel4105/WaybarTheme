@@ -62,3 +62,10 @@ Inspired by other themes and community customizations:
 🔗 Wallpaper2: [alphacoders.com](https://wall.alphacoders.com/big.php?i=896653)
 
 🤖 And quite a few AI-assisted queries.
+
+---
+
+## Note
+
+For more icons:[NerdFonts](https://www.nerdfonts.com/cheat-sheet)
+
