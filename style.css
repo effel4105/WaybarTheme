@@ -1,174 +1,111 @@
-/* -- Global rules -- */
 * {
-  border: none;
-  font-family: "JetbrainsMono Nerd Font";
-  font-size: 15px;
-  min-height: 10px;
+    border: none;
+    border-radius: 0;
+    font-family: "Hack", "Font Awesome 5 Free", monospace;
+    font-size: 10px;
+    min-height: 0;
 }
 
 window#waybar {
-  background: rgba(34, 36, 54, 0.6);
+    background: rgba(40, 42, 54, 0.95);
+    color: #f8f8f2;
 }
 
-window#waybar.hidden {
-  opacity: 0.2;
-}
-
-/* - Genera rules for visible modules -- */
-#custom-archicon,
-#clock,
-#cpu,
+/* Common module look */
+#language,
+#keyboard-state,
+#custom-cpu,
 #memory,
-#disk,
 #temperature,
+#custom-sound,
+#backlight,
 #idle_inhibitor,
-#pulseaudio,
-#pulseaudio-slider,
-#network,
-#language {
-  color: #161320;
-  margin-top: 6px;
-  margin-bottom: 6px;
-  padding-left: 10px;
-  padding-right: 10px;
-  transition: none;
-}
-
-/* Separation to the left */
-#custom-archicon,
-#cpu,
-#idle_inhibitor {
-  margin-left: 5px;
-  border-top-left-radius: 10px;
-  border-bottom-left-radius: 10px;
-}
-
-/* Separation to the rigth */
+#custom-wifi,
+#custom-notifications,
+#tray,
+#battery,
 #clock,
-#temperature,
+#custom-power {
+    background: #44475a;
+    color: #f8f8f2;
+    margin: 0 2px;
+    padding: 0 8px;
+    border-radius: 6px;
+}
+
+/* Left side: language + workspace block */
 #language {
-  margin-right: 5px;
-  border-top-right-radius: 10px;
-  border-bottom-right-radius: 10px;
+    margin-left: 6px;
+    color: #bd93f9;
+    font-size: 14px;
+    padding: 0 12px;
+    font-weight: 600;
 }
 
-/* -- Specific styles -- */
-
-/* Modules left */
-#custom-archicon {
-  font-size: 20px;
-  color: #89B4FA;
-  background: #161320;
-  padding-right: 17px;
-}
-
-#clock {
-  background: #ABE9B3;
-}
-
-#cpu {
-  background: #96CDFB;
-}
-
-#memory {
-  background: #DDB6F2;
-}
-
-#disk {
-  background: #F5C2E7;
-}
-
-#temperature {
-  background: #F8BD96;
-}
-
-/* Modules center */
 #workspaces {
-  background: rgba(0, 0, 0, 0.5);
-  border-radius: 10px;
-  margin: 6px 5px;
-  padding: 0px 6px;
+    margin-left: 8px;
+    padding: 0 4px;
+    background: rgba(68, 71, 90, 0.85);
+    border: 1px solid #6272a4;
+    border-radius: 8px;
 }
 
 #workspaces button {
-  color: #B5E8E0;
-  background: transparent;
-  padding: 4px 4px;
-  transition: color 0.3s ease, text-shadow 0.3s ease, transform 0.3s ease;
+    padding: 0 10px;
+    margin: 3px 2px;
+    color: #f8f8f2;
+    background: transparent;
+    border-radius: 6px;
+    border-bottom: 2px solid transparent;
 }
 
-#workspaces button.occupied {
-  color: #A6E3A1;
+#workspaces button.active,
+#workspaces button.focused {
+    background: #6272a4;
+    border-bottom: 2px solid #50fa7b;
 }
 
-#workspaces button.active {
-  color: #89B4FA;
-  text-shadow: 0 0 4px #ABE9B3;
+#workspaces button.urgent {
+    background: #ff5555;
+    border-bottom: 2px solid #ffb86c;
 }
 
 #workspaces button:hover {
-  color: #89B4FA;
+    background: #50536b;
 }
 
-#workspaces button.active:hover {}
-
-/* Modules right */
-#taskbar {
-  background: transparent;
-  border-radius: 10px;
-  padding: 0px 5px;
-  margin: 6px 5px;
+/* Center module */
+#keyboard-state {
+    color: #8be9fd;
 }
 
-#taskbar button {
-  padding: 0px 5px;
-  margin: 0px 3px;
-  border-radius: 6px;
-  transition: background 0.3s ease;
+/* Right side section dividers:
+   resources | controls | system */
+#custom-cpu {
+    margin-left: 10px;
+    font-weight: 500;
+    padding: 0 6px;
+    font-family: "Hack", "Noto Color Emoji", "Font Awesome 5 Free", monospace;
 }
 
-#taskbar button.active {
-  background: rgba(34, 36, 54, 0.5);
+#custom-sound {
+    margin-left: 10px;
+    border-left: 1px solid #6272a4;
+    padding-left: 10px;
 }
 
-#taskbar button:hover {
-  background: rgba(34, 36, 54, 0.5);
+#battery {
+    margin-left: 10px;
+    border-left: 1px solid #6272a4;
+    padding-left: 10px;
 }
 
-#idle_inhibitor {
-  background: #B5E8E0;
-  padding-right: 15px;
+#custom-wifi {
+    font-weight: 500;
+    padding: 0 6px;
+    font-family: "Hack", "Noto Color Emoji", "Font Awesome 5 Free", monospace;
 }
 
-#pulseaudio {
-  min-width: 55px;
-  color: #1A1826;
-  background: #F5E0DC;
-}
-
-#pulseaudio-slider {
-  color: #1A1826;
-  background: #E8A2AF;
-  min-width: 50px;
-}
-
-#pulseaudio-slider slider {}
-
-
-#network {
-  background: #CBA6F7;
-  padding-right: 13px;
-}
-
-#language {
-  background: #A6E3A1;
-  padding-right: 15px;
-}
-
-/* === Optional animation === */
-@keyframes blink {
-  to {
-    background-color: #BF616A;
-    color: #B5E8E0;
-  }
+#custom-sound.muted {
+    color: #6272a4;
 }
